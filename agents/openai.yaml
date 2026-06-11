@@ -1,0 +1,4 @@
+interface:
+  display_name: "CPP Supply Hub"
+  short_description: "Creator CRM sourcing, scoring, and CPP dedupe"
+  default_prompt: "Use $cpp-supply-hub to run creator sourcing, CRM scoring, and CPP Outreach dedupe."
